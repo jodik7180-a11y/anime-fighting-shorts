@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anime Fighting Shorts</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#050510;color:white;
+ font-family:Arial;text-align:center;
+}
+.scene{
+ width:min(100%,420px);
+ height:100svh;min-height:550px;
+ margin:auto;position:relative;overflow:hidden;
+ background:radial-gradient(circle,#25134d,#080817 65%);
+ display:flex;align-items:center;justify-content:center;
+ flex-direction:column;
+}
+h1{font-size:25px;text-shadow:0 0 15px #9b59ff}
+.fighters{
+ display:flex;justify-content:space-around;
+ align-items:center;width:100%;margin-top:45px;
+}
+.fighter{
+ font-size:65px;font-weight:bold;
+ animation:float 1s infinite alternate;
+ text-shadow:0 0 22px currentColor;
+}
+.gojo{color:#60caff}
+.itachi{color:#ff3434}
+.vs{font-size:30px;color:white}
+.energy{
+ position:absolute;width:100px;height:100px;
+ border-radius:50%;filter:blur(3px);
+ animation:clash 2s infinite;
+}
+.blue{background:#00baff;left:8%;top:58%}
+.red{background:#ff164d;right:8%;top:58%}
+.flash{
+ position:absolute;inset:0;
+ background:white;opacity:0;
+ animation:flash 2s infinite;
+ pointer-events:none;
+}
+.caption{
+ position:absolute;bottom:75px;
+ font-size:19px;font-weight:bold;
+ text-shadow:0 0 15px #fff;
+}
+@keyframes float{
+ from{transform:translateY(-10px)}
+ to{transform:translateY(15px)}
+}
+@keyframes clash{
+ 0%,100%{transform:scale(.7)}
+ 50%{transform:translateX(100px) scale(1.5)}
+}
+@keyframes flash{
+ 0%,75%,100%{opacity:0}
+ 80%{opacity:.8}
+}
+</style>
+</head>
+<body>
+<div class="scene">
+<h1>ULTIMATE ANIME BATTLE</h1>
+<div class="fighters">
+<div class="fighter gojo">GOJO</div>
+<div class="vs">VS</div>
+<div class="fighter itachi">ITACHI</div>
+</div>
+<div class="energy blue"></div>
+<div class="energy red"></div>
+<div class="flash"></div>
+<div class="caption">POWER CLASH ⚡</div>
+</div>
+</body>
+</html>
